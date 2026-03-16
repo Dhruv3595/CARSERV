@@ -1,0 +1,19 @@
+{
+  "bookings": [
+    {
+      "id": 2,
+      "service_id": 3,
+      "vehicle_type_id": 2
+    },
+    {
+      "id": 10,
+      "service_id": 5,
+      "vehicle_type_id": 2
+    },
+    {
+      "id": 12,
+      "service_id": 6,
+      "vehicle_type_id": 5
+    }
+  ]
+}

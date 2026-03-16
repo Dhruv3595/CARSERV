@@ -1,0 +1,62 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "service_name": "Exterior Washing",
+      "provider_id": null,
+      "is_active": 1
+    },
+    {
+      "id": 6,
+      "service_name": "foam wash",
+      "provider_id": 4,
+      "is_active": 1
+    },
+    {
+      "id": 2,
+      "service_name": "Foam Washing",
+      "provider_id": null,
+      "is_active": 1
+    },
+    {
+      "id": 5,
+      "service_name": "GLOSS PPF",
+      "provider_id": null,
+      "is_active": 1
+    },
+    {
+      "id": 3,
+      "service_name": "Interior Cleaning",
+      "provider_id": null,
+      "is_active": 1
+    },
+    {
+      "id": 4,
+      "service_name": "Touchless Car Wash",
+      "provider_id": null,
+      "is_active": 1
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 1,
+      "name": "2 Wheeler"
+    },
+    {
+      "id": 2,
+      "name": "4 Wheeler (Hatchback)"
+    },
+    {
+      "id": 3,
+      "name": "4 Wheeler (Sedan)"
+    },
+    {
+      "id": 5,
+      "name": "BIG SUV"
+    },
+    {
+      "id": 4,
+      "name": "SUV"
+    }
+  ]
+}

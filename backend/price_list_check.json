@@ -1,0 +1,220 @@
+{
+  "prices": [
+    {
+      "id": 25,
+      "service_id": 6,
+      "vehicle_id": 3,
+      "price": "1500.00",
+      "status": 1,
+      "provider_id": 4
+    },
+    {
+      "id": 1,
+      "service_id": 1,
+      "vehicle_id": 1,
+      "price": "150.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 2,
+      "service_id": 1,
+      "vehicle_id": 2,
+      "price": "200.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 3,
+      "service_id": 1,
+      "vehicle_id": 3,
+      "price": "250.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 4,
+      "service_id": 1,
+      "vehicle_id": 4,
+      "price": "350.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 5,
+      "service_id": 2,
+      "vehicle_id": 1,
+      "price": "200.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 6,
+      "service_id": 2,
+      "vehicle_id": 2,
+      "price": "280.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 7,
+      "service_id": 2,
+      "vehicle_id": 3,
+      "price": "350.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 8,
+      "service_id": 2,
+      "vehicle_id": 4,
+      "price": "450.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 9,
+      "service_id": 3,
+      "vehicle_id": 1,
+      "price": "180.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 10,
+      "service_id": 3,
+      "vehicle_id": 2,
+      "price": "280.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 11,
+      "service_id": 3,
+      "vehicle_id": 3,
+      "price": "350.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 12,
+      "service_id": 3,
+      "vehicle_id": 4,
+      "price": "500.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 13,
+      "service_id": 4,
+      "vehicle_id": 1,
+      "price": "220.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 14,
+      "service_id": 4,
+      "vehicle_id": 2,
+      "price": "320.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 15,
+      "service_id": 4,
+      "vehicle_id": 3,
+      "price": "400.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 16,
+      "service_id": 4,
+      "vehicle_id": 4,
+      "price": "550.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 17,
+      "service_id": 5,
+      "vehicle_id": 2,
+      "price": "35000.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 18,
+      "service_id": 5,
+      "vehicle_id": 3,
+      "price": "55000.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 19,
+      "service_id": 5,
+      "vehicle_id": 4,
+      "price": "85000.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 20,
+      "service_id": 1,
+      "vehicle_id": 5,
+      "price": "500.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 21,
+      "service_id": 2,
+      "vehicle_id": 5,
+      "price": "650.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 22,
+      "service_id": 3,
+      "vehicle_id": 5,
+      "price": "800.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 23,
+      "service_id": 4,
+      "vehicle_id": 5,
+      "price": "950.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 24,
+      "service_id": 5,
+      "vehicle_id": 5,
+      "price": "150000.00",
+      "status": 1,
+      "provider_id": 1
+    },
+    {
+      "id": 26,
+      "service_id": 6,
+      "vehicle_id": 5,
+      "price": "2500.00",
+      "status": 1,
+      "provider_id": 4
+    },
+    {
+      "id": 27,
+      "service_id": 15,
+      "vehicle_id": 5,
+      "price": "125000.00",
+      "status": 1,
+      "provider_id": 4
+    }
+  ]
+}
