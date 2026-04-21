@@ -1,4 +1,10 @@
 # CarServ - Car Wash Booking System
+## 👨‍💻 Developed By
+Dhruv Pandya  
+Full Stack Developer  
+
+- GitHub: https://github.com/Dhruv3595
+- LinkedIn: https://linkedin.com/in/dhruv-pandya07
 
 ## 🚀 Full-Stack: React + Node.js + PostgreSQL
 
